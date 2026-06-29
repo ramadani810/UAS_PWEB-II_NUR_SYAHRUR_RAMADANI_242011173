@@ -1,0 +1,185 @@
+:root {
+            --primary-color: #ffe4af;
+            --bg-color: #0c1322;
+            --text-color: #dce2f7;
+            --surface-variant: #2e3545;
+            --primary-container: #ffc107;
+        }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: 'Inter', sans-serif; }
+        .glass-panel { background: rgba(31, 41, 55, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 1rem; }
+        .text-primary-custom { color: var(--primary-color); }
+        .bg-primary-container-custom { background-color: var(--primary-container); color: #261a00; }
+        .btn-primary-custom { background-color: var(--primary-container); border: none; border-radius: 50px; padding: 0.75rem 2rem; font-weight: 600; }
+        .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+/* Progress Background */
+.progress{
+    height:18px;
+    border-radius:20px;
+    background:#2d3748;
+}
+
+/* Progress Bar */
+.progress-bar{
+    border-radius:20px;
+    background:#ffc107;
+}
+
+/* Persentase */
+.skill-html{
+    width:95%;
+}
+
+.skill-css{
+    width:85%;
+}
+
+.skill-bootstrap{
+    width:60%;
+}
+
+.skill-laravel{
+    width:55%;
+}
+
+.skill-python{
+    width:65%;
+}
+
+.skill-PHP{
+    width:70%;
+}
+
+.skill-JavaScript{
+    width:65%;
+}
+
+.card{
+    transition: all .3s ease;
+    border-width: 2px;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(255, 191, 0, 0.637);
+}
+
+.project-card{
+    overflow:hidden;
+    border-radius:18px;
+    transition:.35s;
+}
+
+.project-card img{
+    transition:.4s;
+}
+
+.project-card:hover img{
+    transform:scale(1.08);
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(255,193,7,.18);
+}
+
+.btn-primary-custom{
+
+    background:#FFC107;
+
+    color:#111827;
+
+    border:2px solid #FFC107;
+
+    border-radius:50px;
+
+    padding:12px 28px;
+
+    font-weight:600;
+
+    transition:.3s ease;
+
+}
+
+.btn-primary-custom:hover{
+
+    background:transparent;
+
+    color:#FFC107;
+
+    border-color:#000000;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(255,193,7,.25);
+
+}
+
+.btn-primary-custom:active{
+
+    background:#FFC107 !important;
+
+    color:#111827 !important;
+
+    transform:scale(.96);
+
+}
+
+/* ===========================
+   NAVBAR ACTIVE ANIMATION
+=========================== */
+
+.navbar-nav .nav-link{
+
+    position:relative;
+
+    color:#d1d5db;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.navbar-nav .nav-link:hover{
+
+    color:#FFC107;
+
+}
+
+.navbar-nav .nav-link.active{
+
+    color:#FFC107 !important;
+
+}
+
+.navbar-nav .nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:3px;
+
+    background:#FFC107;
+
+    border-radius:20px;
+
+    transform:translateX(-50%);
+
+    transition:.35s ease;
+
+}
+
+.navbar-nav .nav-link.active::after{
+
+    width:100%;
+
+}
